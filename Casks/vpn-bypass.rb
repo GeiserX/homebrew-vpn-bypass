@@ -1,6 +1,6 @@
 cask "vpn-bypass" do
-  version "6.6.2"
-  sha256 "6660927e21652d6c57ee66e68c640f6f77145302d26fabc232d6e6c3c12d8469"
+  version "6.7.0"
+  sha256 "2165ea0a8c40de17b7021188d743596dffdcc261429ac1755483006bc5d27628"
 
   url "https://github.com/GeiserX/VPN-Bypass/releases/download/v#{version}/VPN-Bypass-#{version}.dmg"
   name "VPN Bypass"
